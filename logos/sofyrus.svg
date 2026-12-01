@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" fill="none">
+  <path d="M12 5L22 11V21L12 27L2 21V11L12 5Z" stroke="#111111" stroke-width="2.2"/>
+  <circle cx="12" cy="16" r="3.5" fill="#111111"/>
+  <text x="30" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111111">Sofyrus</text>
+</svg>

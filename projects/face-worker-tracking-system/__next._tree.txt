@@ -1,0 +1,8 @@
+:HL["/Portfolio_ahk/_next/static/chunks/398u-i2s8xdf4.css","style"]
+:HL["/Portfolio_ahk/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Portfolio_ahk/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Portfolio_ahk/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"face-worker-tracking-system","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
+0:{"b":"3OhN6jLbMiUqlLB3kk3an","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
